@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=VA Check
+Icon=/usr/share/icons/Adwaita/48x48/emblems/emblem-system.png
+Exec=/bin/bash -l -c '/home/sirius/shared/gop-services/va-check/sirius-hla-va-check.py'
+StartupNotify=true
+Terminal=false
